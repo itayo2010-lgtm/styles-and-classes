@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<style>
+.tab-btn { 
+    padding: 10px 20px; 
+    border: 1px solid #ccc; 
+    cursor: pointer; 
+    margin: 2px; 
+    text-transform: uppercase;
+}
+
+
+.active { 
+    background-color: #3498db; 
+    color: white; 
+    font-weight: bold; 
+}
+
+#display { 
+    margin-top: 20px; 
+    padding: 20px; 
+    border: 1px solid #3498db; 
+    min-height: 50px; 
+    text-transform: uppercase;
+}
+</style>
+</head>
+<body>
+
+<h2 style="text-transform: uppercase;">choose a tab</h2>
+
+<button class="tab-btn active" onclick="showTab(0)">first tab</button>
+<button class="tab-btn" onclick="showTab(1)">second tab</button>
+<button class="tab-btn" onclick="showTab(2)">third tab</button>
+
+<div id="display">fIRST TAB</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
